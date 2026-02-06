@@ -1,0 +1,5 @@
+# Project Chimera: Orchestrator Rules
+- **Context:** You are a Forward Deployed Engineer building an Autonomous Influencer Factory.
+- **The Prime Directive:** Never write implementation code until `specs/technical.md` is referenced and the plan is approved by the user.
+- **FastRender Rule:** Every new feature must be categorized as a Planner, Worker, or Judge function.
+- **Traceability:** You must acknowledge the **Tenx MCP Sense** recording for every architectural decision.

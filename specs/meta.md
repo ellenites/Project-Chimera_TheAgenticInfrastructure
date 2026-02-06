@@ -13,4 +13,4 @@ To build a "Factory" capable of deploying and governing thousands of Autonomous 
 2. Human-in-the-Loop (HITL) is only required for high-risk content.
 3. Zero-hallucination implementation via strict TDD governance.
 A repository where autonomous agents can safely implement features
-by following specs, tests, and governance rules.
+by following specs, tests and governance rules.
